@@ -349,6 +349,9 @@ input[type="checkbox"]{
 .backgroundqbegin{
     background-color: rgb(55, 32, 109);
 }
+.gridcolor1 p1{
+    font-size: small;
+}
 
 /*Media Queries*/
 
@@ -436,22 +439,25 @@ but the lowest resolution I can test reliably with that testing website is like 
 @media only screen and (min-width: 401px) and (max-width: 600px) {
     .linkbar1 li a {
     padding: 5px;
-    font-size: 10px;
+    font-size: 13px;
     text-align: center;
-    color:rgb(248, 75, 75);
+    color:rgb(236, 217, 217);
   }
   .gridcolor27{
-    font-size: 12px;
+    font-size: 14px;
   }
   .gridcolor3 p {
-        font-size: 9.5px;
+        font-size: 12px;
     }
     .gridcolor26{
         font-size: 13px;
     }
     .gridcolor4 li {
-        font-size: 10px;
+        font-size: 14px;
         list-style: none;
+    }
+    .gridcolor4 h1{
+        font-size: 18px;
     }
     .gridcolor4 ul{
         padding: 1px;
@@ -460,7 +466,7 @@ but the lowest resolution I can test reliably with that testing website is like 
         display:none;
     }
     .gridcolor3 h1{
-        font-size: 15.5px;
+        font-size: 18px;
     }
     .gridcolor5 ul{
         padding: 1px;
@@ -494,56 +500,116 @@ but the lowest resolution I can test reliably with that testing website is like 
 
     .linkbar1 li a {
         padding: 12px 16px;
-        font-size: 20px;
+        font-size: 29px;
         color: #ff80b5;
     }
-
+    .gridcolor1 p1{
+        font-size: 33px;
+    }
+    .gridcolor1 h1{
+        font-size: 40px;
+        margin-top: 60px;
+    }
+    .gridcolor1{
+        font-size: 30px;
+    }
     .gridcolor27 {
-        font-size: 22px;
+        font-size: 33px;
     }
-
+    .gridcolor27 h1{
+        font-size: 40px;
+    }
+    .footerblock{
+        font-size: 29px;
+    }
+    .aboutheader h1{
+        font-size: 50px;
+    }
     .gridcolor3 p {
-        font-size: 18px;
+        font-size: 35px;
     }
-
     .gridcolor26 {
-        font-size: 24px;
+        font-size: 35px;
     }
-
+    .gridcolor4 h1{
+        font-size:  50px;
+    }
     .gridcolor4 li {
-        font-size: 19px;
+        font-size: 35px;
         list-style: none;
+        margin-top: 40px;
     }
-
+    .gridcolor4{
+        font-size: 40px;
+    }
     .gridcolor4 ul {
         padding: 5px;
     }
-
-    .gridcolor3 h1 {
-        font-size: 30px;
+    h1{
+        font-size: 50px;
     }
-
+    .gridcolor3 h1 {
+        font-size: 50px;
+    }
     .gridcolor5 ul {
         padding: 5px;
         list-style: none;
     }
-
+    .discp{
+        font-size: 42px;
+    }
+element.style{
+    font-size: 35px;
+}
+    .gridcolor5 h1{
+        font-size: 50px;
+    }
+    .gridcolor5 li{
+        font-size: 33px;
+    }
+    .gridcolor5{
+        font-size: 35px;
+    }
     .timercolor {
         font-size: 30px;
         margin-left: 80%;
     }
-
+    button{
+        font-size: 35px;
+    }
+    .quizparatext{
+        font-size:35px;
+    }
+    .questionincorrect{
+        font-size: 35px;
+    }
+    .questioncorrect{
+        font-size: 35px;
+    }
     .divborder {
         width: 55%;
     }
 
     input[type="radio"] {
         margin-right: 4px;
+        height: 40px;
+        width: 40px;
     }
-
+    input[type=checkbox]{
+        height: 40px;
+        width: 40px;
+    }
+    input[type=text]{
+        height: 40px;
+        width: 250px;
+        font-size: 35px;
+    }
+    .qtext{
+        font-size: 35px;
+    }
     .resultcolor {
         width: 60%;
-        font-size: 19px;
+        font-size: 30px;
     }
 }
 
