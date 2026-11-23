@@ -506,6 +506,9 @@ but the lowest resolution I can test reliably with that testing website is like 
     .gridcolor1 p1{
         font-size: 33px;
     }
+    .gridcolor1 p{
+        font-size: 35px;
+    }
     .gridcolor1 h1{
         font-size: 40px;
         margin-top: 60px;
@@ -530,6 +533,9 @@ but the lowest resolution I can test reliably with that testing website is like 
     }
     .gridcolor26 {
         font-size: 35px;
+    }
+    .gridcolor26 h1{
+        font-size: 40px;
     }
     .gridcolor4 h1{
         font-size:  50px;
@@ -558,9 +564,9 @@ but the lowest resolution I can test reliably with that testing website is like 
     .discp{
         font-size: 42px;
     }
-element.style{
+    p{
     font-size: 35px;
-}
+    }
     .gridcolor5 h1{
         font-size: 50px;
     }
@@ -571,7 +577,7 @@ element.style{
         font-size: 35px;
     }
     .timercolor {
-        font-size: 30px;
+        font-size: 40px;
         margin-left: 80%;
     }
     button{
@@ -611,6 +617,9 @@ element.style{
         width: 60%;
         font-size: 30px;
     }
+    .divborder h3{
+        font-size: 50px;
+    }
 }
 
 
@@ -619,118 +628,125 @@ element.style{
 
     .linkbar1 li a {
         padding: 22px 26px;
-        font-size: 38px;
+        font-size: 60px;
         color: darkkhaki;
     }
-
+    .gridcolor1 p1{
+        font-size: 73px;
+    }
+    .gridcolor1 p{
+        font-size: 75px;
+    }
+    .gridcolor1 h1{
+        font-size: 110px;
+        margin-top: 210px;
+    }
+    .gridcolor1{
+        font-size: 70px;
+    }
     .gridcolor27 {
-        font-size: 34px;
+        font-size: 73px;
     }
-
+    .gridcolor27 h1{
+        font-size: 100px;
+    }
+    .footerblock{
+        font-size: 69px;
+    }
+    .aboutheader h1{
+        font-size: 120px;
+    }
     .gridcolor3 p {
-        font-size: 28px;
+        font-size: 75px;
     }
-
     .gridcolor26 {
-        font-size: 38px;
+        font-size: 75px;
     }
-
+    .gridcolor26 h1{
+        font-size: 100px;
+    }
+    .gridcolor4 h1{
+        font-size:  100px;
+    }
     .gridcolor4 li {
-        font-size: 30px;
+        font-size: 75px;
         list-style: none;
+        margin-top: 100px;
     }
-
+    .gridcolor4{
+        font-size: 100px;
+    }
     .gridcolor4 ul {
-        padding: 10px;
+        padding: 5px;
     }
-
-
+    h1{
+        font-size: 110px;
+    }
     .gridcolor3 h1 {
-        font-size: 48px;
+        font-size: 110px;
     }
-
     .gridcolor5 ul {
-        padding: 10px;
+        padding: 5px;
         list-style: none;
     }
-
+    .discp{
+        font-size: 102px;
+    }
+    p{
+    font-size: 75px;
+    }
+    .gridcolor5 h1{
+        font-size: 110px;
+    }
+    .gridcolor5 li{
+        font-size: 73px;
+    }
+    .gridcolor5{
+        font-size: 75px;
+    }
     .timercolor {
-        font-size: 48px;
+        font-size: 100px;
         margin-left: 80%;
     }
-
+    button{
+        font-size: 75px;
+    }
+    .quizparatext{
+        font-size:75px;
+    }
+    .questionincorrect{
+        font-size: 75px;
+    }
+    .questioncorrect{
+        font-size: 75px;
+    }
     .divborder {
         width: 55%;
     }
 
     input[type="radio"] {
-        margin-right: 8px;
+        margin-right: 4px;
+        height: 140px;
+        width: 70px;
     }
-
+    input[type=checkbox]{
+        height: 140px;
+        width: 70px;
+    }
+    input[type=text]{
+        height: 90px;
+        width: 500px;
+        font-size: 75px;
+    }
+    .qtext{
+        font-size: 75px;
+    }
     .resultcolor {
         width: 60%;
-        font-size: 30px;
+        font-size: 70px;
     }
-}
-
-
-/* 8K TV */
-/*these all need to be like in the 100s idk what this was smoking (gridcolor 26/7 are roughly right)*/
-@media only screen and (min-width: 7680px) {
-
-    .linkbar1 li a {
-        padding: 40px 48px;
-        font-size: 72px;
-        color: rgb(109, 167, 255);
-    }
-
-    .gridcolor27 {
-        font-size: 152px;
-    }
-
-    .gridcolor3 p {
-        font-size: 44px;
-    }
-
-    .gridcolor26 {
-        font-size: 158px;
-    }
-
-    .gridcolor4 li {
-        font-size: 46px;
-        list-style: none;
-    }
-
-    .gridcolor4 ul {
-        padding: 18px;
-    }
-
-
-    .gridcolor3 h1 {
-        font-size: 76px;
-    }
-
-    .gridcolor5 ul {
-        padding: 18px;
-        list-style: none;
-    }
-
-    .timercolor {
-        font-size: 76px;
-        margin-left: 80%;
-    }
-
-    .divborder {
-        width: 55%;
-    }
-
-    input[type="radio"] {
-        margin-right: 16px;
-    }
-
-    .resultcolor {
-        width: 60%;
-        font-size: 46px;
+    .divborder h3{
+        font-size: 110px;
     }
 }
 
