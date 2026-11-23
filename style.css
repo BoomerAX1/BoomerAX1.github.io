@@ -609,6 +609,7 @@ but the lowest resolution I can test reliably with that testing website is like 
 
 
 /* 8K TV */
+/*these all need to be like in the 100s idk what this was smoking (gridcolor 26/7 are roughly right)*/
 @media only screen and (min-width: 7680px) {
 
     .linkbar1 li a {
@@ -618,7 +619,7 @@ but the lowest resolution I can test reliably with that testing website is like 
     }
 
     .gridcolor27 {
-        font-size: 52px;
+        font-size: 152px;
     }
 
     .gridcolor3 p {
@@ -626,7 +627,7 @@ but the lowest resolution I can test reliably with that testing website is like 
     }
 
     .gridcolor26 {
-        font-size: 58px;
+        font-size: 158px;
     }
 
     .gridcolor4 li {
