@@ -686,6 +686,12 @@ but the lowest resolution I can test reliably with that testing website is like 
         font-size: 60px;
         color: darkkhaki;
     }
+    .container1 div{
+        padding: 60px; 
+    }
+    .gridnocolor h1{
+        font-size: 110px;
+    }
     .gridcolor1 p1{
         font-size: 73px;
     }
