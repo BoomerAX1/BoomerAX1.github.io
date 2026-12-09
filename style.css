@@ -352,6 +352,10 @@ input[type="checkbox"]{
 .gridcolor1 p1{
     font-size: small;
 }
+#referenceheader{
+    text-align: center;
+    font-size: 25px;
+}
 
 /*Media Queries*/
 
@@ -812,8 +816,4 @@ but the lowest resolution I can test reliably with that testing website is like 
     .divborder h3{
         font-size: 110px;
     }
-}
-#referenceheader{
-    text-align: center;
-    font-size: 25px;
 }
