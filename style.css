@@ -381,24 +381,52 @@ NOTE: This breaks at around ~294 px if I shrink it super small with my VS code p
 but the lowest resolution I can test reliably with that testing website is like 320px so it should be fine
 */
 @media only screen and (max-width: 400px) {
+
+    .col4{
+        grid-column: span 12;
+    }
+    .col8{
+        grid-column: span 12;
+    }
+    .col5{
+        grid-column:span 12;
+    }
+    #aboutblank1{
+        display: none;
+    }
+    #aboutblank2{
+        display: none;
+    }
+    #col5immune{
+    grid-column: span 5;
+  }
     .linkbar1 li a {
     padding: 5px;
-    font-size: 10px;
+    font-size: 11px;
     text-align: center;
     color:rgb(129, 238, 178);
   }
   .gridcolor27{
     font-size: 12px;
   }
+  .gridcolor26 p{
+    font-size: 16px;
+  }
+  .gridcolor26 h1{
+    font-size: 22px;
+  }
   .gridcolor3 p {
-        font-size: 9.5px;
+        font-size: 14px;
     }
     .gridcolor26{
         font-size: 13px;
     }
     .gridcolor4 li {
-        font-size: 10px;
+        font-size: 17px;
         list-style: none;
+    }
+    .gridcolor4 h1{
+        font-size: 22px;
     }
     .gridcolor4 ul{
         padding: 1px;
@@ -407,7 +435,7 @@ but the lowest resolution I can test reliably with that testing website is like 
         display:none;
     }
     .gridcolor3 h1{
-        font-size: 15.5px;
+        font-size: 22px;
     }
     .gridcolor5 ul{
         padding: 1px;
@@ -437,6 +465,30 @@ but the lowest resolution I can test reliably with that testing website is like 
 
 /* Extra small devices (phones, 600px and down) */
 @media only screen and (min-width: 401px) and (max-width: 600px) {
+    .col4{
+        grid-column: span 12;
+    }
+    .col8{
+        grid-column: span 12;
+    }
+    .col5{
+        grid-column:span 12;
+    }
+    #aboutblank1{
+        display: none;
+    }
+    #aboutblank2{
+        display: none;
+    }
+      .gridcolor26 p{
+    font-size: 16px;
+  }
+  .gridcolor26 h1{
+    font-size: 22px;
+  }
+  #col5immune{
+    grid-column: span 5;
+  }
     .linkbar1 li a {
     padding: 5px;
     font-size: 13px;
@@ -447,14 +499,17 @@ but the lowest resolution I can test reliably with that testing website is like 
     font-size: 14px;
   }
   .gridcolor3 p {
-        font-size: 12px;
+        font-size: 14px;
     }
     .gridcolor26{
         font-size: 13px;
     }
     .gridcolor4 li {
-        font-size: 14px;
+        font-size: 17px;
         list-style: none;
+    }
+    .gridcolor4 h1{
+        font-size: 22px;
     }
     .gridcolor4 h1{
         font-size: 18px;
@@ -466,7 +521,7 @@ but the lowest resolution I can test reliably with that testing website is like 
         display:none;
     }
     .gridcolor3 h1{
-        font-size: 18px;
+        font-size: 22px;
     }
     .gridcolor5 ul{
         padding: 1px;
