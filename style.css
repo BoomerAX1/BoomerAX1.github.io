@@ -395,6 +395,7 @@ but the lowest resolution I can test reliably with that testing website is like 
     .col5{
         grid-column:span 12;
     }
+    /*These column redefinitions do stacking for lower screen sizes*/
     #aboutblank1{
         display: none;
     }
@@ -404,6 +405,7 @@ but the lowest resolution I can test reliably with that testing website is like 
     #col5immune{
     grid-column: span 5;
   }
+  /*This is to retain the original column value that centers the test button*/
     .linkbar1 li a {
     padding: 5px;
     font-size: 11px;
@@ -467,7 +469,7 @@ but the lowest resolution I can test reliably with that testing website is like 
 
 }
 
-/* Extra small devices (phones, 600px and down) */
+/* Small devices (phones, 600px and down) */
 @media only screen and (min-width: 401px) and (max-width: 600px) {
     .col4{
         grid-column: span 12;
@@ -554,7 +556,7 @@ but the lowest resolution I can test reliably with that testing website is like 
 
 
 
-/* Large TV */
+/* TV */
 @media only screen and (min-width: 1920px) {
 
     .linkbar1 li a {
